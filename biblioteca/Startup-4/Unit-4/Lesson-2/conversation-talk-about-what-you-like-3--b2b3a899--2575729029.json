@@ -1,0 +1,136 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 2",
+  "activityId": "2575729029",
+  "title": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:i just finished writing the north pole ice cream ads. it was a lot of work, and really stressful.flavio: [slot]|[\"i can imagine.\",\"i imagine so.\",\"imagine that.\"]",
+      "id": "2575729029:0:itemi_1",
+      "activityId": "2575729029",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "I can imagine.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729029",
+        "observedAt": "2026-12-24T22:16:39.915Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T22:16:39.915Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "flavio:do you know tom perry's movies?jim: [slot]|[\"are you just kidding?\",\"are you kidding me?\",\"are you kidding?\"]",
+      "id": "2575729029:0:itemi_3",
+      "activityId": "2575729029",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "Are you kidding?",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729029",
+        "observedAt": "2026-12-24T22:16:39.915Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T22:16:39.915Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:remember that scene when they're in the museum and they walk into the photos?flavio: [slot]|[\"that was so awesome.\",\"totally awesome scene.\",\"totally awesome.\"]",
+      "id": "2575729029:0:itemi_4",
+      "activityId": "2575729029",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "Totally awesome.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729029",
+        "observedAt": "2026-12-24T22:16:39.915Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T22:16:39.915Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "flavio:have you seen the new photography show at the art institute?jim: [slot]|[\"no, but i want to.\",\"nobody wants to.\",\"not yet. i want to.\"]",
+      "id": "2575729029:0:itemi_5",
+      "activityId": "2575729029",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "No, but I want to.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729029",
+        "observedAt": "2026-12-24T22:16:39.915Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T22:16:39.915Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:do you still play?flavio: [slot]|[\"not as much as i'd like.\",\"not much of what i like.\",\"not so much, but i'd like to.\"]",
+      "id": "2575729029:0:itemi_7",
+      "activityId": "2575729029",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Not as much as I'd like.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729029",
+        "observedAt": "2026-12-24T22:16:39.915Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T22:16:39.915Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about what you like 3 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:you should come on saturday. their guitarist is amazing. i can introduce you.flavio: [slot]|[\"yeah, he sounds great!\",\"yeah, his sound is great!\",\"yeah, that sounds great!\"]",
+      "id": "2575729029:0:itemi_8",
+      "activityId": "2575729029",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "Yeah, that sounds great!",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729029",
+        "observedAt": "2026-12-24T22:16:39.915Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T22:16:39.915Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
