@@ -1,0 +1,170 @@
+{
+  "formatVersion": 2,
+  "book": "Sin libro asignado",
+  "unit": "Unit 4",
+  "lesson": "Lesson 1",
+  "activityId": "2575717445",
+  "title": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "it was nice meeting you. let's stay in [slot] .",
+      "id": "2575717445:0:itemi_1",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "touch",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "my sister loves to [slot] everything on social media.",
+      "id": "2575717445:0:itemi_2",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "post",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i'm so happy my kids can video [slot] with their grandma.",
+      "id": "2575717445:0:itemi_3",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "chat",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i don't like going to stores, but i love to [slot] online.",
+      "id": "2575717445:0:itemi_4",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "shop",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i've been emailing her for work for a long time. it will be fun to finally meet in [slot] .",
+      "id": "2575717445:0:itemi_5",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "person",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "she has a new website. she plans to travel the world and write a [slot] about all of her adventures.",
+      "id": "2575717445:0:itemi_6",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "blog",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i haven't seen you for ages. we need to [slot] up. i want to know everything!",
+      "id": "2575717445:0:itemi_7",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "catch",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    },
+    {
+      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "we connect [slot] a lot, through social media and sometimes email.",
+      "id": "2575717445:0:itemi_8",
+      "activityId": "2575717445",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "online",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575717445",
+        "observedAt": "2026-12-24T20:12:22.862Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:12:22.862Z"
+    }
+  ]
+}
