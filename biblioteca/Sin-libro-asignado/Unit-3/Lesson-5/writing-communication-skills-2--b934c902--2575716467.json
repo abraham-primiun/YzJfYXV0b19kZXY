@@ -1,0 +1,110 @@
+{
+  "formatVersion": 2,
+  "book": "Sin libro asignado",
+  "unit": "Unit 3",
+  "lesson": "Lesson 5",
+  "activityId": "2575716467",
+  "title": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"empathy, which is the ability to understand the way someone else might feel, helps you communicate more effectively.\",\"many couples have fights because they don't communicate well.\",\"the ability to communicate well with others is important in your professional and personal life.\"]",
+      "id": "2575716467:0:i_1_RESPONSE_1",
+      "activityId": "2575716467",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_1",
+      "answer": "Many couples have fights because they don't communicate well.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716467",
+        "observedAt": "2026-12-24T20:04:46.578Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:04:46.578Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"empathy will help you prepare for this conversation.\",\"for instance, imagine you had to tell an employee that you needed to decrease the number of hours they could work each week because you don't have enough work for them.\",\"having empathy can help you when you have to deliver bad news to someone.\",\"my brother's friend lost her job last month.\",\"you can also think about the questions your employee will have, like how soon circumstances could improve.\",\"you can imagine that they might feel surprised or disappointed.\"]",
+      "id": "2575716467:0:i_1_RESPONSE_2",
+      "activityId": "2575716467",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_2",
+      "answer": "My brother's friend lost her job last month.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716467",
+        "observedAt": "2026-12-24T20:04:46.578Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:04:46.578Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"a clothing store tried to post a funny ad on social media.\",\"as a result, many customers were angry.\",\"i usually go to the store instead of shopping online.\",\"on the other hand, a lack of empathy can have negative effects.\",\"one example of this happened during a deadly snowstorm.\",\"several people had died or been injured in the storm, so people felt like the company did not care that their lives were in danger.\",\"the post said, \\\"since you're trapped at home, it's a great time to shop online!\\\"\"]",
+      "id": "2575716467:0:i_1_RESPONSE_3",
+      "activityId": "2575716467",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_3",
+      "answer": "I usually go to the store instead of shopping online.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716467",
+        "observedAt": "2026-12-24T20:04:46.578Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:04:46.578Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"empathy, or knowing how to \\\"put yourself in someone else's shoes,\\\" takes practice, but it is a worthwhile goal.\",\"everyone should have goals in their life.\",\"it shows you respect others and are concerned about them.\"]",
+      "id": "2575716467:0:i_1_RESPONSE_4",
+      "activityId": "2575716467",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_4",
+      "answer": "Everyone should have goals in their life.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716467",
+        "observedAt": "2026-12-24T20:04:46.578Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:04:46.578Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "the value of empathythe ability to communicate well with others is important in your professional and personal life. empathy, which is the ability to understand the way someone else might feel, helps you communicate more effectively. many couples have fights because they don't communicate well.having empathy can help you when you have to deliver bad news to someone. for instance, imagine you had to tell an employee that you needed to decrease the number of hours they could work each week because you don't have enough work for them. empathy will help you prepare for this conversation. my brother's friend lost her job last month. you can imagine that they might feel surprised or disappointed. you can also think about the questions your employee will have, like how soon circumstances could improve.on the other hand, a lack of empathy can have negative effects. one example of this happened during a deadly snowstorm. a clothing store tried to post a funny ad on social media. the post said, \"since you're trapped at home, it's a great time to shop online!\" i usually go to the store instead of shopping online. as a result, many customers were angry. several people had died or been injured in the storm, so people felt like the company did not care that their lives were in danger.empathy, or knowing how to \"put yourself in someone else's shoes,\" takes practice, but it is a worthwhile goal. everyone should have goals in their life. it shows you respect others and are concerned about them.",
+      "id": "2575716467:0:itemi_1",
+      "activityId": "2575716467",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "Many couples have fights because they don't communicate well.",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716467",
+        "observedAt": "2026-12-24T20:01:12.733Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T20:01:12.733Z"
+    }
+  ]
+}

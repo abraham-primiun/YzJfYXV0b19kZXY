@@ -1,0 +1,90 @@
+{
+  "formatVersion": 2,
+  "book": "Sin libro asignado",
+  "unit": "Unit 3",
+  "lesson": "Lesson 3",
+  "activityId": "2575574533",
+  "title": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:0",
+      "id": "2575574533:0:i_1RESPONSE_1",
+      "activityId": "2575574533",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "Used the wrong word",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575574533",
+        "observedAt": "2026-12-24T19:43:51.316Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:43:51.316Z"
+    },
+    {
+      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:1",
+      "id": "2575574533:0:i_1RESPONSE_2",
+      "activityId": "2575574533",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_2",
+      "answer": "Friend became angry",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575574533",
+        "observedAt": "2026-12-24T19:43:51.316Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:43:51.316Z"
+    },
+    {
+      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:2",
+      "id": "2575574533:0:i_1RESPONSE_3",
+      "activityId": "2575574533",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_3",
+      "answer": "Heard the wrong word",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575574533",
+        "observedAt": "2026-12-24T19:43:51.316Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:43:51.316Z"
+    },
+    {
+      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:3",
+      "id": "2575574533:0:i_1RESPONSE_4",
+      "activityId": "2575574533",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_4",
+      "answer": "Gave a gift",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575574533",
+        "observedAt": "2026-12-24T19:43:51.316Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:43:51.316Z"
+    }
+  ]
+}

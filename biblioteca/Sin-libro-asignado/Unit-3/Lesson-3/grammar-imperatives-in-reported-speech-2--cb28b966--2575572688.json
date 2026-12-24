@@ -1,0 +1,170 @@
+{
+  "formatVersion": 2,
+  "book": "Sin libro asignado",
+  "unit": "Unit 3",
+  "lesson": "Lesson 3",
+  "activityId": "2575572688",
+  "title": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "john told me, \"review the plans.\" [slot] .",
+      "id": "2575572688:0:itemi_2",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "John told me to review the plans",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "lee said, \"don't make any more changes.\" [slot] .",
+      "id": "2575572688:0:itemi_3",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "Lee said not to make any more changes",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "niki told us, \"take notes at the meeting.\" [slot] .",
+      "id": "2575572688:0:itemi_4",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "Niki told us to take notes at the meeting",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "jae said, \"stay on schedule.\" [slot] .",
+      "id": "2575572688:0:itemi_5",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "Jae said to stay on schedule",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "amy said, \"don't assume anything.\" [slot] .",
+      "id": "2575572688:0:itemi_6",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "Amy said not to assume anything",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "mia told her son, \"don't get frustrated.\" [slot] .",
+      "id": "2575572688:0:itemi_7",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Mia told her son not to get frustrated",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "bob told me, \"clarify the instructions.\" [slot] .",
+      "id": "2575572688:0:itemi_8",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "Bob told me to clarify the instructions",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    },
+    {
+      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "our manager said, \"figure out a good time to meet again.\" [slot] .",
+      "id": "2575572688:0:itemi_9",
+      "activityId": "2575572688",
+      "attemptSegment": "0",
+      "questionId": "itemi_9",
+      "answer": "Our manager said to figure out a good time to meet again",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575572688",
+        "observedAt": "2026-12-23T23:46:51.886Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-23T23:46:51.886Z"
+    }
+  ]
+}
