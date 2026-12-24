@@ -1,0 +1,110 @@
+{
+  "formatVersion": 2,
+  "book": "Sin libro asignado",
+  "unit": "Unit 3",
+  "lesson": "Lesson 5",
+  "activityId": "2575716313",
+  "title": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:0",
+      "id": "2575716313:0:i_1RESPONSE_1",
+      "activityId": "2575716313",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "Empathy helps you to communicate better.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716313",
+        "observedAt": "2026-12-24T19:59:33.252Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:59:33.252Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:1",
+      "id": "2575716313:0:i_1RESPONSE_2",
+      "activityId": "2575716313",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_2",
+      "answer": "Empathy helps you prepare for difficult conversations.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716313",
+        "observedAt": "2026-12-24T19:59:33.252Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:59:33.252Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:2",
+      "id": "2575716313:0:i_1RESPONSE_3",
+      "activityId": "2575716313",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_3",
+      "answer": "You can imagine how someone might feel and what they might ask.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716313",
+        "observedAt": "2026-12-24T19:59:33.252Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:59:33.252Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:3",
+      "id": "2575716313:0:i_1RESPONSE_4",
+      "activityId": "2575716313",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_4",
+      "answer": "Ignoring empathy can cause problems.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716313",
+        "observedAt": "2026-12-24T19:59:33.252Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:59:33.252Z"
+    },
+    {
+      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:4",
+      "id": "2575716313:0:i_1RESPONSE_5",
+      "activityId": "2575716313",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_5",
+      "answer": "People might feel that they are not valued.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575716313",
+        "observedAt": "2026-12-24T19:59:33.252Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-24T19:59:33.252Z"
+    }
+  ]
+}
