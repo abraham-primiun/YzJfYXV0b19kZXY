@@ -1,0 +1,2516 @@
+{
+  "formatVersion": 1,
+  "books": [
+    {
+      "name": "Sin libro asignado",
+      "units": [
+        {
+          "name": "Unit 3",
+          "lessons": [
+            {
+              "name": "Lesson 3",
+              "activities": [
+                {
+                  "activityId": "2575350364",
+                  "title": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "i'm sorry i missed your visit! i didn't assume / misunderstand / realize you were in town.",
+                      "id": "2575350364:0:itemi_1",
+                      "activityId": "2575350364",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "realize",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575350364",
+                        "observedAt": "2026-12-23T22:50:46.484Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:50:46.484Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "we need to figure out / realize / assume the answer to this problem, but it's very difficult!",
+                      "id": "2575350364:0:itemi_2",
+                      "activityId": "2575350364",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "figure out",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575350364",
+                        "observedAt": "2026-12-23T22:50:46.484Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:50:46.484Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "can you please assume / clarify / misunderstand this point? i don't understand it.",
+                      "id": "2575350364:0:itemi_3",
+                      "activityId": "2575350364",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "clarify",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575350364",
+                        "observedAt": "2026-12-23T22:50:46.484Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:50:46.484Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "let me explain. i don't want you to be confused / clarify / realize about what i'm saying.",
+                      "id": "2575350364:0:itemi_4",
+                      "activityId": "2575350364",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "be confused",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575350364",
+                        "observedAt": "2026-12-23T22:50:46.484Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:50:46.484Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "just ask him the question. don't clarify / realize / assume that you know what he's thinking.",
+                      "id": "2575350364:0:itemi_5",
+                      "activityId": "2575350364",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "assume",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575350364",
+                        "observedAt": "2026-12-23T22:50:46.484Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:50:46.484Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "she explained her ideas carefully so that we wouldn't figure out / misunderstand / clarify them.",
+                      "id": "2575350364:0:itemi_6",
+                      "activityId": "2575350364",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "misunderstand",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575350364",
+                        "observedAt": "2026-12-23T22:50:46.484Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:50:46.484Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575560918",
+                  "title": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "i'm sorry i missed your visit! i didn't assume / misunderstand / realize you were in town.",
+                      "id": "2575560918:0:itemi_1",
+                      "activityId": "2575560918",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "realize",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575560918",
+                        "observedAt": "2026-12-23T22:58:37.920Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:58:37.920Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "we need to figure out / realize / assume the answer to this problem, but it's very difficult!",
+                      "id": "2575560918:0:itemi_2",
+                      "activityId": "2575560918",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "figure out",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575560918",
+                        "observedAt": "2026-12-23T22:58:37.920Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:58:37.920Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "can you please assume / clarify / misunderstand this point? i don't understand it.",
+                      "id": "2575560918:0:itemi_3",
+                      "activityId": "2575560918",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "clarify",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575560918",
+                        "observedAt": "2026-12-23T22:58:37.920Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:58:37.920Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "let me explain. i don't want you to be confused / clarify / realize about what i'm saying.",
+                      "id": "2575560918:0:itemi_4",
+                      "activityId": "2575560918",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "be confused",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575560918",
+                        "observedAt": "2026-12-23T22:58:37.920Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:58:37.920Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "just ask him the question. don't clarify / realize / assume that you know what he's thinking.",
+                      "id": "2575560918:0:itemi_5",
+                      "activityId": "2575560918",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "assume",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575560918",
+                        "observedAt": "2026-12-23T22:58:37.920Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:58:37.920Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: words related to understanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "questionSignature": "she explained her ideas carefully so that we wouldn't figure out / misunderstand / clarify them.",
+                      "id": "2575560918:0:itemi_6",
+                      "activityId": "2575560918",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "misunderstand",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575560918",
+                        "observedAt": "2026-12-23T22:58:37.920Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T22:58:37.920Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575569132",
+                  "title": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:what did the teacher say?b:he [slot] us [slot] off our phones during the test.a:can we use our notes?b:no. he [slot] [slot] our books or notes.|slot:0",
+                      "id": "2575569132:0:i_1RESPONSE_1",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_1",
+                      "answer": "told",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:what did the teacher say?b:he [slot] us [slot] off our phones during the test.a:can we use our notes?b:no. he [slot] [slot] our books or notes.|slot:1",
+                      "id": "2575569132:0:i_1RESPONSE_2",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_2",
+                      "answer": "to turn",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:what did the teacher say?b:he [slot] us [slot] off our phones during the test.a:can we use our notes?b:no. he [slot] [slot] our books or notes.|slot:2",
+                      "id": "2575569132:0:i_1RESPONSE_3",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_3",
+                      "answer": "said",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:what did the teacher say?b:he [slot] us [slot] off our phones during the test.a:can we use our notes?b:no. he [slot] [slot] our books or notes.|slot:3",
+                      "id": "2575569132:0:i_1RESPONSE_4",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_4",
+                      "answer": "not to use",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:my manager [slot] [slot] her a copy of the presentation, but i can't figure out which one. we delivered several presentations last week.b:can you [slot] her [slot] ? a:good idea. i'll send her a message right now.|slot:0",
+                      "id": "2575569132:0:i_2RESPONSE_1",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_2RESPONSE_1",
+                      "answer": "said",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:my manager [slot] [slot] her a copy of the presentation, but i can't figure out which one. we delivered several presentations last week.b:can you [slot] her [slot] ? a:good idea. i'll send her a message right now.|slot:1",
+                      "id": "2575569132:0:i_2RESPONSE_2",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_2RESPONSE_2",
+                      "answer": "to send",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:my manager [slot] [slot] her a copy of the presentation, but i can't figure out which one. we delivered several presentations last week.b:can you [slot] her [slot] ? a:good idea. i'll send her a message right now.|slot:2",
+                      "id": "2575569132:0:i_2RESPONSE_3",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_2RESPONSE_3",
+                      "answer": "ask",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "a:my manager [slot] [slot] her a copy of the presentation, but i can't figure out which one. we delivered several presentations last week.b:can you [slot] her [slot] ? a:good idea. i'll send her a message right now.|slot:3",
+                      "id": "2575569132:0:i_2RESPONSE_4",
+                      "activityId": "2575569132",
+                      "attemptSegment": "0",
+                      "questionId": "i_2RESPONSE_4",
+                      "answer": "to clarify",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575569132",
+                        "observedAt": "2026-12-23T23:32:15.075Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:32:15.075Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575570581",
+                  "title": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "john told me, \"review the plans.\" [slot] .",
+                      "id": "2575570581:0:itemi_2",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "John told me to review the plans",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "lee said, \"don't make any more changes.\" [slot] .",
+                      "id": "2575570581:0:itemi_3",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "Lee said not to make any more changes",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "niki told us, \"take notes at the meeting.\" [slot] .",
+                      "id": "2575570581:0:itemi_4",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "Niki told us to take notes at the meeting",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "jae said, \"stay on schedule.\" [slot] .",
+                      "id": "2575570581:0:itemi_5",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "Jae said to stay on schedule",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "amy said, \"don't assume anything.\" [slot] .",
+                      "id": "2575570581:0:itemi_6",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "Amy said not to assume anything",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "mia told her son, \"don't get frustrated.\" [slot] .",
+                      "id": "2575570581:0:itemi_7",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "Mia told her son not to get frustrated",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "bob told me, \"clarify the instructions.\" [slot] .",
+                      "id": "2575570581:0:itemi_8",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "Bob told me to clarify the instructions",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "our manager said, \"figure out a good time to meet again.\" [slot] .",
+                      "id": "2575570581:0:itemi_9",
+                      "activityId": "2575570581",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_9",
+                      "answer": "Our manager said to figure out a good time to meet again",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575570581",
+                        "observedAt": "2026-12-23T23:45:14.940Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:45:14.940Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575572688",
+                  "title": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "john told me, \"review the plans.\" [slot] .",
+                      "id": "2575572688:0:itemi_2",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "John told me to review the plans",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "lee said, \"don't make any more changes.\" [slot] .",
+                      "id": "2575572688:0:itemi_3",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "Lee said not to make any more changes",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "niki told us, \"take notes at the meeting.\" [slot] .",
+                      "id": "2575572688:0:itemi_4",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "Niki told us to take notes at the meeting",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "jae said, \"stay on schedule.\" [slot] .",
+                      "id": "2575572688:0:itemi_5",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "Jae said to stay on schedule",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "amy said, \"don't assume anything.\" [slot] .",
+                      "id": "2575572688:0:itemi_6",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "Amy said not to assume anything",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "mia told her son, \"don't get frustrated.\" [slot] .",
+                      "id": "2575572688:0:itemi_7",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "Mia told her son not to get frustrated",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "bob told me, \"clarify the instructions.\" [slot] .",
+                      "id": "2575572688:0:itemi_8",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "Bob told me to clarify the instructions",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: imperatives in reported speech 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "our manager said, \"figure out a good time to meet again.\" [slot] .",
+                      "id": "2575572688:0:itemi_9",
+                      "activityId": "2575572688",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_9",
+                      "answer": "Our manager said to figure out a good time to meet again",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572688",
+                        "observedAt": "2026-12-23T23:46:51.886Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:46:51.886Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575572790",
+                  "title": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "lynn told us to make ____ copies.|[\"13\",\"30\"]",
+                      "id": "2575572790:0:itemi_1",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "13",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "sam asked me to wait for ____ minutes.|[\"14\",\"40\"]",
+                      "id": "2575572790:0:itemi_2",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "40",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "open your books to page ____.|[\"14\",\"40\"]",
+                      "id": "2575572790:0:itemi_3",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "14",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "i'm ____.|[\"18\",\"80\"]",
+                      "id": "2575572790:0:itemi_4",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "18",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "on his next birthday, he'll be ____ years old.|[\"17\",\"75\"]",
+                      "id": "2575572790:0:itemi_5",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "75",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "i asked frank how many people came, and he said ____.|[\"16\",\"60\"]",
+                      "id": "2575572790:0:itemi_6",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "60",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "we have ____ books on the shelf.|[\"15\",\"50\"]",
+                      "id": "2575572790:0:itemi_7",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "15",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "ann is ____.|[\"26\",\"6\"]",
+                      "id": "2575572790:0:itemi_8",
+                      "activityId": "2575572790",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "26",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572790",
+                        "observedAt": "2026-12-23T23:51:33.701Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:33.701Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575572877",
+                  "title": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "lynn told us to make ____ copies.|[\"13\",\"30\"]",
+                      "id": "2575572877:0:itemi_1",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "13",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "sam asked me to wait for ____ minutes.|[\"14\",\"40\"]",
+                      "id": "2575572877:0:itemi_2",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "40",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "open your books to page ____.|[\"14\",\"40\"]",
+                      "id": "2575572877:0:itemi_3",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "14",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "i'm ____.|[\"18\",\"80\"]",
+                      "id": "2575572877:0:itemi_4",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "18",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "on his next birthday, he'll be ____ years old.|[\"17\",\"75\"]",
+                      "id": "2575572877:0:itemi_5",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "75",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "i asked frank how many people came, and he said ____.|[\"16\",\"60\"]",
+                      "id": "2575572877:0:itemi_6",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "60",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "we have ____ books on the shelf.|[\"15\",\"50\"]",
+                      "id": "2575572877:0:itemi_7",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "15",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    },
+                    {
+                      "exerciseTitle": "pronunciation: numbers and moving stress 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "ann is ____.|[\"26\",\"6\"]",
+                      "id": "2575572877:0:itemi_8",
+                      "activityId": "2575572877",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "26",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575572877",
+                        "observedAt": "2026-12-23T23:51:19.652Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-23T23:51:19.652Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575573732",
+                  "title": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "lisa learned french [slot] she learned english.|[\"after\",\"at the same time as\",\"before\"]",
+                      "id": "2575573732:0:itemi_1",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "before",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "lisa's friend thought that she [slot] some money.|[\"earned\",\"stole\",\"won\"]",
+                      "id": "2575573732:0:itemi_2",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "won",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "lisa's friend got mad because lisa didn't want to [slot] .|[\"let him pay for dinner\",\"pay for dinner\",\"talk about the money\"]",
+                      "id": "2575573732:0:itemi_3",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "pay for dinner",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "later, lisa and her friend [slot] the misunderstanding.|[\"didn't talk about\",\"figured out\",\"were angry about\"]",
+                      "id": "2575573732:0:itemi_4",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "figured out",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "daniel was [slot] when he thought that stephanie was leaving.|[\"angry\",\"embarrassed\",\"unhappy\"]",
+                      "id": "2575573732:0:itemi_5",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "unhappy",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "stephanie [slot] .|[\"ate the cake with daniel\",\"gave the cake back to daniel\",\"took the cake home\"]",
+                      "id": "2575573732:0:itemi_6",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "ate the cake with Daniel",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "stephanie explained to daniel that [slot] .|[\"carlo was leaving, not her\",\"he shouldn't listen to her conversations\",\"she didn't plan to leave monday\"]",
+                      "id": "2575573732:0:itemi_7",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "she didn't plan to leave Monday",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "stephanie thought that daniel's mistake was [slot] .|[\"embarrassing\",\"funny\",\"strange\"]",
+                      "id": "2575573732:0:itemi_8",
+                      "activityId": "2575573732",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "funny",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575573732",
+                        "observedAt": "2026-12-24T00:01:49.018Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:49.018Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575574533",
+                  "title": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:0",
+                      "id": "2575574533:0:i_1RESPONSE_1",
+                      "activityId": "2575574533",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_1",
+                      "answer": "Used the wrong word",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574533",
+                        "observedAt": "2026-12-24T19:43:51.316Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:43:51.316Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:1",
+                      "id": "2575574533:0:i_1RESPONSE_2",
+                      "activityId": "2575574533",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_2",
+                      "answer": "Friend became angry",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574533",
+                        "observedAt": "2026-12-24T19:43:51.316Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:43:51.316Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:2",
+                      "id": "2575574533:0:i_1RESPONSE_3",
+                      "activityId": "2575574533",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_3",
+                      "answer": "Heard the wrong word",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574533",
+                        "observedAt": "2026-12-24T19:43:51.316Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:43:51.316Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 2 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "cause in lisa's story: [slot] effect in lisa's story: [slot] cause in daniel's story: [slot] effect in daniel's story: [slot]|slot:3",
+                      "id": "2575574533:0:i_1RESPONSE_4",
+                      "activityId": "2575574533",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_4",
+                      "answer": "Gave a gift",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574533",
+                        "observedAt": "2026-12-24T19:43:51.316Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:43:51.316Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575574996",
+                  "title": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "lisa learned french [slot] she learned english.|[\"after\",\"at the same time as\",\"before\"]",
+                      "id": "2575574996:0:itemi_1",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "before",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "lisa's friend thought that she [slot] some money.|[\"earned\",\"stole\",\"won\"]",
+                      "id": "2575574996:0:itemi_2",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "won",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "lisa's friend got mad because lisa didn't want to [slot] .|[\"let him pay for dinner\",\"pay for dinner\",\"talk about the money\"]",
+                      "id": "2575574996:0:itemi_3",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "pay for dinner",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "later, lisa and her friend [slot] the misunderstanding.|[\"didn't talk about\",\"figured out\",\"were angry about\"]",
+                      "id": "2575574996:0:itemi_4",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "figured out",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "daniel was [slot] when he thought that stephanie was leaving.|[\"angry\",\"embarrassed\",\"unhappy\"]",
+                      "id": "2575574996:0:itemi_5",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "unhappy",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "stephanie [slot] .|[\"ate the cake with daniel\",\"gave the cake back to daniel\",\"took the cake home\"]",
+                      "id": "2575574996:0:itemi_6",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "ate the cake with Daniel",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "stephanie explained to daniel that [slot] .|[\"carlo was leaving, not her\",\"he shouldn't listen to her conversations\",\"she didn't plan to leave monday\"]",
+                      "id": "2575574996:0:itemi_7",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "she didn't plan to leave Monday",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    },
+                    {
+                      "exerciseTitle": "listening: talk about a misunderstanding 1 – unit 3 > lesson 3 – myenglishlab",
+                      "exerciseType": "inline-choice",
+                      "questionSignature": "stephanie thought that daniel's mistake was [slot] .|[\"embarrassing\",\"funny\",\"strange\"]",
+                      "id": "2575574996:0:itemi_8",
+                      "activityId": "2575574996",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "funny",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-inline-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575574996",
+                        "observedAt": "2026-12-24T00:01:37.403Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T00:01:37.403Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lesson 4",
+              "activities": [
+                {
+                  "activityId": "2575714954",
+                  "title": "reading: hobbies 1 – unit 3 > lesson 4 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "reading: hobbies 1 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "this article is about ___.how to be more productive at workhow creative activities help ushow to find a new creative hobby|[\"how creative activities help us\",\"how to be more productive at work\",\"how to find a new creative hobby\"]",
+                      "id": "2575714954:0:itemi_1",
+                      "activityId": "2575714954",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "how creative activities help us",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575714954",
+                        "observedAt": "2026-12-24T19:45:08.380Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:45:08.380Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575715078",
+                  "title": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:0",
+                      "id": "2575715078:0:i_1RESPONSE_1",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_1",
+                      "answer": "working too much",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:1",
+                      "id": "2575715078:0:i_1RESPONSE_2",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_2",
+                      "answer": "happy and relaxed",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:2",
+                      "id": "2575715078:0:i_1RESPONSE_3",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_3",
+                      "answer": "work faster",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:3",
+                      "id": "2575715078:0:i_1RESPONSE_4",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_4",
+                      "answer": "productivity at work",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:4",
+                      "id": "2575715078:0:i_1RESPONSE_5",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_5",
+                      "answer": "recover from stress",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:5",
+                      "id": "2575715078:0:i_1RESPONSE_6",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_6",
+                      "answer": "our lives",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:6",
+                      "id": "2575715078:0:i_1RESPONSE_7",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_7",
+                      "answer": "grow neurons",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 2 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "1the writer's doctor wanted him to find a hobby because he was [slot] .2taking a painting class made the writer feel [slot] .3learning a new hobby also helped the writer [slot] .4a san francisco state university professor studied people's [slot] .5the study showed that hobbies are helpful because they let people [slot] .6we feel more in control of [slot] if we do something fun before or after work.7when we learn something new, our brains [slot] to process new information.8the writer is going to [slot] .|slot:7",
+                      "id": "2575715078:0:i_1RESPONSE_8",
+                      "activityId": "2575715078",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_8",
+                      "answer": "try another hobby",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715078",
+                        "observedAt": "2026-12-24T19:47:30.670Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:47:30.670Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575715293",
+                  "title": "reading: hobbies 3 – unit 3 > lesson 4 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "reading: hobbies 3 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "what does \"recovery\" mean?doing something fun when you're not workinglearning a new skill to use at workremembering how to do a new skill|[\"doing something fun when you're not working\",\"learning a new skill to use at work\",\"remembering how to do a new skill\"]",
+                      "id": "2575715293:0:itemi_1",
+                      "activityId": "2575715293",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "doing something fun when you're not working",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715293",
+                        "observedAt": "2026-12-24T19:58:02.107Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:58:02.107Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 3 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "what helped the writer recover?working in a quiet roomtaking short breaks during worktaking a painting class|[\"taking a painting class\",\"taking short breaks during work\",\"working in a quiet room\"]",
+                      "id": "2575715293:0:itemi_2",
+                      "activityId": "2575715293",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "taking a painting class",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715293",
+                        "observedAt": "2026-12-24T19:58:02.107Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:58:02.107Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 3 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "what happens if we don't take time to recover?we can work too hardwe can forget important thingswe can feel really tired|[\"we can feel really tired\",\"we can forget important things\",\"we can work too hard\"]",
+                      "id": "2575715293:0:itemi_3",
+                      "activityId": "2575715293",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "we can feel really tired",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715293",
+                        "observedAt": "2026-12-24T19:58:02.107Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:58:02.107Z"
+                    },
+                    {
+                      "exerciseTitle": "reading: hobbies 3 – unit 3 > lesson 4 – myenglishlab",
+                      "exerciseType": "multiple-choice",
+                      "questionSignature": "what does a neuron do? processes information in the brainmakes us feel calmer and more relaxedmakes us more productive|[\"makes us feel calmer and more relaxed\",\"makes us more productive\",\"processes information in the brain\"]",
+                      "id": "2575715293:0:itemi_4",
+                      "activityId": "2575715293",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "processes information in the brain",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-multiple-choice-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575715293",
+                        "observedAt": "2026-12-24T19:58:02.107Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:58:02.107Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lesson 5",
+              "activities": [
+                {
+                  "activityId": "2575716313",
+                  "title": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:0",
+                      "id": "2575716313:0:i_1RESPONSE_1",
+                      "activityId": "2575716313",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_1",
+                      "answer": "Empathy helps you to communicate better.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716313",
+                        "observedAt": "2026-12-24T19:59:33.252Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:59:33.252Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:1",
+                      "id": "2575716313:0:i_1RESPONSE_2",
+                      "activityId": "2575716313",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_2",
+                      "answer": "Empathy helps you prepare for difficult conversations.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716313",
+                        "observedAt": "2026-12-24T19:59:33.252Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:59:33.252Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:2",
+                      "id": "2575716313:0:i_1RESPONSE_3",
+                      "activityId": "2575716313",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_3",
+                      "answer": "You can imagine how someone might feel and what they might ask.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716313",
+                        "observedAt": "2026-12-24T19:59:33.252Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:59:33.252Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:3",
+                      "id": "2575716313:0:i_1RESPONSE_4",
+                      "activityId": "2575716313",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_4",
+                      "answer": "Ignoring empathy can cause problems.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716313",
+                        "observedAt": "2026-12-24T19:59:33.252Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:59:33.252Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 1 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "drag-drop",
+                      "questionSignature": "main argument: [slot] paragraph 2supporting argument: [slot] reason: [slot] paragraph 3 supporting argument: [slot] reason: [slot]|slot:4",
+                      "id": "2575716313:0:i_1RESPONSE_5",
+                      "activityId": "2575716313",
+                      "attemptSegment": "0",
+                      "questionId": "i_1RESPONSE_5",
+                      "answer": "People might feel that they are not valued.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-drag-drop-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716313",
+                        "observedAt": "2026-12-24T19:59:33.252Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T19:59:33.252Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575716467",
+                  "title": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "group-selection",
+                      "questionSignature": "[\"empathy, which is the ability to understand the way someone else might feel, helps you communicate more effectively.\",\"many couples have fights because they don't communicate well.\",\"the ability to communicate well with others is important in your professional and personal life.\"]",
+                      "id": "2575716467:0:i_1_RESPONSE_1",
+                      "activityId": "2575716467",
+                      "attemptSegment": "0",
+                      "questionId": "i_1_RESPONSE_1",
+                      "answer": "Many couples have fights because they don't communicate well.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-group-selection-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716467",
+                        "observedAt": "2026-12-24T20:04:46.578Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:04:46.578Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "group-selection",
+                      "questionSignature": "[\"empathy will help you prepare for this conversation.\",\"for instance, imagine you had to tell an employee that you needed to decrease the number of hours they could work each week because you don't have enough work for them.\",\"having empathy can help you when you have to deliver bad news to someone.\",\"my brother's friend lost her job last month.\",\"you can also think about the questions your employee will have, like how soon circumstances could improve.\",\"you can imagine that they might feel surprised or disappointed.\"]",
+                      "id": "2575716467:0:i_1_RESPONSE_2",
+                      "activityId": "2575716467",
+                      "attemptSegment": "0",
+                      "questionId": "i_1_RESPONSE_2",
+                      "answer": "My brother's friend lost her job last month.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-group-selection-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716467",
+                        "observedAt": "2026-12-24T20:04:46.578Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:04:46.578Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "group-selection",
+                      "questionSignature": "[\"a clothing store tried to post a funny ad on social media.\",\"as a result, many customers were angry.\",\"i usually go to the store instead of shopping online.\",\"on the other hand, a lack of empathy can have negative effects.\",\"one example of this happened during a deadly snowstorm.\",\"several people had died or been injured in the storm, so people felt like the company did not care that their lives were in danger.\",\"the post said, \\\"since you're trapped at home, it's a great time to shop online!\\\"\"]",
+                      "id": "2575716467:0:i_1_RESPONSE_3",
+                      "activityId": "2575716467",
+                      "attemptSegment": "0",
+                      "questionId": "i_1_RESPONSE_3",
+                      "answer": "I usually go to the store instead of shopping online.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-group-selection-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716467",
+                        "observedAt": "2026-12-24T20:04:46.578Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:04:46.578Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "group-selection",
+                      "questionSignature": "[\"empathy, or knowing how to \\\"put yourself in someone else's shoes,\\\" takes practice, but it is a worthwhile goal.\",\"everyone should have goals in their life.\",\"it shows you respect others and are concerned about them.\"]",
+                      "id": "2575716467:0:i_1_RESPONSE_4",
+                      "activityId": "2575716467",
+                      "attemptSegment": "0",
+                      "questionId": "i_1_RESPONSE_4",
+                      "answer": "Everyone should have goals in their life.",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-group-selection-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716467",
+                        "observedAt": "2026-12-24T20:04:46.578Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:04:46.578Z"
+                    },
+                    {
+                      "exerciseTitle": "writing: communication skills 2 – unit 3 > lesson 5 – myenglishlab",
+                      "exerciseType": "word-selection",
+                      "questionSignature": "the value of empathythe ability to communicate well with others is important in your professional and personal life. empathy, which is the ability to understand the way someone else might feel, helps you communicate more effectively. many couples have fights because they don't communicate well.having empathy can help you when you have to deliver bad news to someone. for instance, imagine you had to tell an employee that you needed to decrease the number of hours they could work each week because you don't have enough work for them. empathy will help you prepare for this conversation. my brother's friend lost her job last month. you can imagine that they might feel surprised or disappointed. you can also think about the questions your employee will have, like how soon circumstances could improve.on the other hand, a lack of empathy can have negative effects. one example of this happened during a deadly snowstorm. a clothing store tried to post a funny ad on social media. the post said, \"since you're trapped at home, it's a great time to shop online!\" i usually go to the store instead of shopping online. as a result, many customers were angry. several people had died or been injured in the storm, so people felt like the company did not care that their lives were in danger.empathy, or knowing how to \"put yourself in someone else's shoes,\" takes practice, but it is a worthwhile goal. everyone should have goals in their life. it shows you respect others and are concerned about them.",
+                      "id": "2575716467:0:itemi_1",
+                      "activityId": "2575716467",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "Many couples have fights because they don't communicate well.",
+                      "result": "confirmed_correct",
+                      "activityKind": "practice",
+                      "provenance": {
+                        "profileId": "myenglishlab-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575716467",
+                        "observedAt": "2026-12-24T20:01:12.733Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:01:12.733Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unit 4",
+          "lessons": [
+            {
+              "name": "Lesson 1",
+              "activities": [
+                {
+                  "activityId": "2575717445",
+                  "title": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "it was nice meeting you. let's stay in [slot] .",
+                      "id": "2575717445:0:itemi_1",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_1",
+                      "answer": "touch",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "my sister loves to [slot] everything on social media.",
+                      "id": "2575717445:0:itemi_2",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "post",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "i'm so happy my kids can video [slot] with their grandma.",
+                      "id": "2575717445:0:itemi_3",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "chat",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "i don't like going to stores, but i love to [slot] online.",
+                      "id": "2575717445:0:itemi_4",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "shop",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "i've been emailing her for work for a long time. it will be fun to finally meet in [slot] .",
+                      "id": "2575717445:0:itemi_5",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "person",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "she has a new website. she plans to travel the world and write a [slot] about all of her adventures.",
+                      "id": "2575717445:0:itemi_6",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "blog",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "i haven't seen you for ages. we need to [slot] up. i want to know everything!",
+                      "id": "2575717445:0:itemi_7",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "catch",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    },
+                    {
+                      "exerciseTitle": "vocabulary: ways to connect 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "we connect [slot] a lot, through social media and sometimes email.",
+                      "id": "2575717445:0:itemi_8",
+                      "activityId": "2575717445",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "online",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717445",
+                        "observedAt": "2026-12-24T20:12:22.862Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:12:22.862Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575717825",
+                  "title": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "before she had a baby, ingrid [slot] on her blog almost every day. now she's too busy. (write)",
+                      "id": "2575717825:0:itemi_2",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "used to write",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "anika [slot] the bus to work, but now she has a car. (take)",
+                      "id": "2575717825:0:itemi_3",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "used to take",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "i [slot] video chat until i got this new camera. (not like)",
+                      "id": "2575717825:0:itemi_4",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "didn't use to like",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "keith never [slot] his social media, but now he checks it every 5 minutes. (check)",
+                      "id": "2575717825:0:itemi_5",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "used to check",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "we [slot] a coffee shop in our neighborhood. now we have several. (not have)",
+                      "id": "2575717825:0:itemi_6",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "didn't use to have",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "[slot] sports in college? (you / play)",
+                      "id": "2575717825:0:itemi_7",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "Did you use to play",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "[slot] in marketing before she worked in sales? (she / work)",
+                      "id": "2575717825:0:itemi_8",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "Did she use to work",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 1 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "what [slot] before we had social media? it was hard to stay in touch with old friends. (we / do)",
+                      "id": "2575717825:0:itemi_9",
+                      "activityId": "2575717825",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_9",
+                      "answer": "did we use to do",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575717825",
+                        "observedAt": "2026-12-24T20:16:58.518Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:16:58.518Z"
+                    }
+                  ]
+                },
+                {
+                  "activityId": "2575718508",
+                  "title": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                  "answers": [
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "when we were in college, we [slot] every friday night. (go out)",
+                      "id": "2575718508:0:itemi_2",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_2",
+                      "answer": "would go out",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "when kurt worked from home, he [slot] with his co-workers every day. (video chat)",
+                      "id": "2575718508:0:itemi_3",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_3",
+                      "answer": "would video chat",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "pam [slot] all the time when she worked in sales. (travel)",
+                      "id": "2575718508:0:itemi_4",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_4",
+                      "answer": "would travel",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "[slot] before you moved here? (where / you / live)",
+                      "id": "2575718508:0:itemi_5",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_5",
+                      "answer": "Where did you use to live",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "before the new mall opened, i [slot] online for most of my clothes. (shop)",
+                      "id": "2575718508:0:itemi_6",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_6",
+                      "answer": "would shop",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "john [slot] for a design company for a while. then he opened his own business. (work)",
+                      "id": "2575718508:0:itemi_7",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_7",
+                      "answer": "used to work",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "when we lived in miami, we [slot] weekends at the beach. (spend)",
+                      "id": "2575718508:0:itemi_8",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_8",
+                      "answer": "would spend",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    },
+                    {
+                      "exerciseTitle": "grammar: used to and would 2 – unit 4 > lesson 1 – myenglishlab",
+                      "exerciseType": "fill-in",
+                      "questionSignature": "[slot] a blog? (she / write)",
+                      "id": "2575718508:0:itemi_9",
+                      "activityId": "2575718508",
+                      "attemptSegment": "0",
+                      "questionId": "itemi_9",
+                      "answer": "Did she use to write",
+                      "result": "confirmed_correct",
+                      "activityKind": "review",
+                      "provenance": {
+                        "profileId": "myenglishlab-fill-in-report-v1",
+                        "profileVersion": "1.0.0",
+                        "reportId": "2575718508",
+                        "observedAt": "2026-12-24T20:27:44.621Z",
+                        "confirmationMarker": ".correctAnswer"
+                      },
+                      "savedAt": "2026-12-24T20:27:44.621Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
