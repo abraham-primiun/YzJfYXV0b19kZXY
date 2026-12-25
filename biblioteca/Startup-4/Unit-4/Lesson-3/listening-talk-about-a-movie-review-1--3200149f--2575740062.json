@@ -1,0 +1,136 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 3",
+  "activityId": "2575740062",
+  "title": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "the reviewer says the movie memories of buenos aires is ____.not as good as the stage versionreally goodok|[\"not as good as the stage version\",\"ok\",\"really good\"]",
+      "id": "2575740062:0:itemi_1",
+      "activityId": "2575740062",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "really good",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575740062",
+        "observedAt": "2026-12-25T00:37:47.199Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:37:47.199Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "michael drucker was invited to an early showing of the movie because he ____.works as a movie reviewerbought expensive ticketsknows one of the actors|[\"bought expensive tickets\",\"knows one of the actors\",\"works as a movie reviewer\"]",
+      "id": "2575740062:0:itemi_2",
+      "activityId": "2575740062",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "works as a movie reviewer",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575740062",
+        "observedAt": "2026-12-25T00:37:47.199Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:37:47.199Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "carl bain is from ____.californianew yorkargentina|[\"argentina\",\"california\",\"new york\"]",
+      "id": "2575740062:0:itemi_3",
+      "activityId": "2575740062",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "New York",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575740062",
+        "observedAt": "2026-12-25T00:37:47.199Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:37:47.199Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "the reviewer thinks russ olson's acting is ____.poorexcellentok|[\"excellent\",\"ok\",\"poor\"]",
+      "id": "2575740062:0:itemi_4",
+      "activityId": "2575740062",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "excellent",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575740062",
+        "observedAt": "2026-12-25T00:37:47.199Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:37:47.199Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "the reviewer thinks anita simmons' performance ____.could be betteris perfectis very poor|[\"could be better\",\"is perfect\",\"is very poor\"]",
+      "id": "2575740062:0:itemi_5",
+      "activityId": "2575740062",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "could be better",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575740062",
+        "observedAt": "2026-12-25T00:37:47.199Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:37:47.199Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: talk about a movie review 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "bain's and connor went to buenos aires ____.for vacationto workto meet|[\"for vacation\",\"to meet\",\"to work\"]",
+      "id": "2575740062:0:itemi_7",
+      "activityId": "2575740062",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "for vacation",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575740062",
+        "observedAt": "2026-12-25T00:37:47.199Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:37:47.199Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
