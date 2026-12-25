@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 3",
+  "activityId": "2575739970",
+  "title": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "they released the movie last year. [slot] .",
+      "id": "2575739970:0:itemi_2",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "The movie was released last year",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "someone interviewed the actors. [slot] .",
+      "id": "2575739970:0:itemi_3",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "The actors were interviewed",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "they make a lot of movies in india. [slot] .",
+      "id": "2575739970:0:itemi_4",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "A lot of movies are made in India",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "jon lee didn't write that book. [slot] .",
+      "id": "2575739970:0:itemi_5",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "That book wasn't written by Jon Lee",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a new actor played the lead role. [slot] .",
+      "id": "2575739970:0:itemi_6",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "The lead role was played by a new actor",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "did someone adapt it from a book? [slot] ?",
+      "id": "2575739970:0:itemi_7",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Was it adapted from a book",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "do people consider her a great actress? [slot] ?",
+      "id": "2575739970:0:itemi_8",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "Is she considered a great actress",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: simple present and simple past passives 2 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "where did they film the movie? [slot] ?",
+      "id": "2575739970:0:itemi_9",
+      "activityId": "2575739970",
+      "attemptSegment": "0",
+      "questionId": "itemi_9",
+      "answer": "Where was the movie filmed",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575739970",
+        "observedAt": "2026-12-25T00:36:41.830Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:36:41.830Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
