@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 3",
+  "activityId": "2575729520",
+  "title": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "that's a great book, but they'll never be able to [slot] it into a movie.|[\"adapt\",\"direct\",\"release\"]",
+      "id": "2575729520:0:itemi_1",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "adapt",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "sometimes an actor quits a show because he's tired of playing the same [slot] .|[\"plot\",\"role\",\"soundtrack\"]",
+      "id": "2575729520:0:itemi_2",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "role",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "i've seen this story a million times. when will hollywood find a new [slot] ?|[\"plot\",\"role\",\"soundtrack\"]",
+      "id": "2575729520:0:itemi_3",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "plot",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "the day they [slot] that movie, there's going to be a long line outside the theater.|[\"adapt\",\"direct\",\"release\"]",
+      "id": "2575729520:0:itemi_4",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "release",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "i'm surprised you never saw that movie. it was a huge [slot] .|[\"blockbuster\",\"plot\",\"role\"]",
+      "id": "2575729520:0:itemi_6",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "blockbuster",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "it's not easy to [slot] a movie. you have to tell all of the actors what to do.|[\"direct\",\"play\",\"release\"]",
+      "id": "2575729520:0:itemi_7",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "direct",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "the star is good-looking, but his [slot] is terrible!|[\"acting\",\"plot\",\"soundtrack\"]",
+      "id": "2575729520:0:itemi_8",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "acting",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: movies 1 – unit 4 > lesson 3 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "which actor [slot] the main role?|[\"directs\",\"plays\",\"releases\"]",
+      "id": "2575729520:0:itemi_9",
+      "activityId": "2575729520",
+      "attemptSegment": "0",
+      "questionId": "itemi_9",
+      "answer": "plays",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575729520",
+        "observedAt": "2026-12-25T00:31:53.231Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-25T00:31:53.231Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
