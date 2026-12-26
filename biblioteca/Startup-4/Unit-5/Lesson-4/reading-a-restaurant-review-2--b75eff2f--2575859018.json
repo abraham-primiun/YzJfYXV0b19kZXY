@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 4",
+  "activityId": "2575859018",
+  "title": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "[slot] likes the service at g street restaurant.|[\"dennis\",\"james\",\"yvonne\"]",
+      "id": "2575859018:0:itemi_1",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "James",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "[slot] goes to the restaurant a lot.|[\"dennis\",\"james\",\"yvonne\"]",
+      "id": "2575859018:0:itemi_2",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "James",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "dennis and his friend had [slot] at g street.|[\"breakfast\",\"dinner\",\"lunch\"]",
+      "id": "2575859018:0:itemi_3",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "dinner",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "dennis [slot] go back there.|[\"definitely will\",\"definitely won't\",\"might\"]",
+      "id": "2575859018:0:itemi_4",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "might",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "g street is [slot] james's office.|[\"close to\",\"far from\",\"next to\"]",
+      "id": "2575859018:0:itemi_5",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "close to",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "g street [slot] .|[\"changes their whole menu every day\",\"has a new menu every week\",\"offers a few new dishes every day\"]",
+      "id": "2575859018:0:itemi_6",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "offers a few new dishes every day",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "yvonne [slot] los angeles.|[\"lives in\",\"was visiting\",\"works in\"]",
+      "id": "2575859018:0:itemi_7",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "was visiting",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "reading: a restaurant review 2 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "yvonne [slot] go to g street again.|[\"definitely will\",\"definitely won't\",\"might\"]",
+      "id": "2575859018:0:itemi_8",
+      "activityId": "2575859018",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "definitely won't",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859018",
+        "observedAt": "2026-12-26T01:45:59.055Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:45:59.055Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
