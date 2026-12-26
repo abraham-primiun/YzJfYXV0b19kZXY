@@ -1,0 +1,199 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575855980",
+  "title": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:0",
+      "id": "2575855980:0:i_1RESPONSE_1",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "starters",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:1",
+      "id": "2575855980:0:i_1RESPONSE_2",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_2",
+      "answer": "main dishes",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:2",
+      "id": "2575855980:0:i_1RESPONSE_3",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_3",
+      "answer": "desserts",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:3",
+      "id": "2575855980:0:i_1RESPONSE_4",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_4",
+      "answer": "salads",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:4",
+      "id": "2575855980:0:i_1RESPONSE_5",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_5",
+      "answer": "appetizer",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:5",
+      "id": "2575855980:0:i_1RESPONSE_6",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_6",
+      "answer": "a la carte",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:6",
+      "id": "2575855980:0:i_1RESPONSE_7",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_7",
+      "answer": "beverage",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:7",
+      "id": "2575855980:0:i_1RESPONSE_8",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_8",
+      "answer": "sides",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: categories on a menu 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1would you like any [slot] before your meal?2most of our [slot] include meat, fish, or chicken.3the chocolate cake is one of our most popular [slot] .4we have several [slot] , including a garden and a caesar salad.5would you like an [slot] before your main dish?6we have several [slot] items, including garlic bread and steamed vegetables.7would you like coffee, tea, or another [slot] ?8our [slot] include french fries and garlic bread, and they're only $3.9we have several special [slot] tonight, including steak and potatoes and a roasted half chicken.|slot:8",
+      "id": "2575855980:0:i_1RESPONSE_9",
+      "activityId": "2575855980",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_9",
+      "answer": "entrées",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855980",
+        "observedAt": "2026-12-26T01:20:25.899Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:20:25.899Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
