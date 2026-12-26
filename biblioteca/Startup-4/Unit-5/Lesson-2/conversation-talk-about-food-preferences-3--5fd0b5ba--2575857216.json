@@ -1,0 +1,52 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575857216",
+  "title": "conversation: talk about food preferences 3 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: talk about food preferences 3 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "mehmet:it does, but i'm trying not [slot] meat.|[\"to eat any red\",\"to eat red\",\"to have red\"]",
+      "id": "2575857216:0:itemi_2",
+      "activityId": "2575857216",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "to eat red",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857216",
+        "observedAt": "2026-12-26T01:31:46.652Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:46.652Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 3 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "mehmet:actually, i'd prefer a side of the seasonal vegetables, [slot] ok?|[\"if it's\",\"if that's\",\"is that\"]",
+      "id": "2575857216:0:itemi_5",
+      "activityId": "2575857216",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "if that's",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857216",
+        "observedAt": "2026-12-26T01:31:46.652Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:46.652Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
