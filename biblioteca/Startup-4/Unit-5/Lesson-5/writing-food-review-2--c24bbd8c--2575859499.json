@@ -1,0 +1,73 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 5",
+  "activityId": "2575859499",
+  "title": "writing: food review 2 – unit 5 > lesson 5 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "writing: food review 2 – unit 5 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"actually, several of my friends have lived in mexico.\",\"he loved learning about the culture and the food there.\",\"he recently invited several of our friends over to show us how to cook a few of his favorite dishes.\",\"my friend yoshio lived in mexico last summer.\"]",
+      "id": "2575859499:0:i_1_RESPONSE_1",
+      "activityId": "2575859499",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_1",
+      "answer": "Actually, several of my friends have lived in Mexico.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859499",
+        "observedAt": "2026-12-26T01:50:02.735Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:50:02.735Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "writing: food review 2 – unit 5 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"cilantro is an herb with small, flat, green leaves that made the tacos taste really fresh.\",\"i never knew how delicious these were!\",\"i put too much on my first taco, and it was so spicy that my mouth felt like it was on fire!\",\"last, we added some salsa.\",\"my friend azania is a vegetarian, so he doesn't eat meat.\",\"one of the foods that yoshio made was tacos.\",\"the most important part of the taco is the corn tortilla, which is about the size of your hand.\",\"then we sprinkled some bright white onions and cilantro on top.\",\"they're soft and not much thicker than a folded napkin, so they tear if you're not careful.\",\"this is a sauce that is made with juicy red tomatoes and onions.\",\"tortillas are like bread, but they're very flat and round.\",\"yoshio added some really hot spices to the salsa.\",\"yoshio grilled beef that had been cut into small pieces, and we put that on our tortillas.\"]",
+      "id": "2575859499:0:i_1_RESPONSE_2",
+      "activityId": "2575859499",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_2",
+      "answer": "My friend Azania is a vegetarian, so he doesn't eat meat.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859499",
+        "observedAt": "2026-12-26T01:50:02.735Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:50:02.735Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "writing: food review 2 – unit 5 > lesson 5 – myenglishlab",
+      "exerciseType": "group-selection",
+      "questionSignature": "[\"i can't wait till it's my turn to share my own favorites!\",\"my friends had so much fun at yoshio's that we've decided to have a party every month to cook food from around the world.\",\"unfortunately, none of us have experience cooking korean food.\"]",
+      "id": "2575859499:0:i_1_RESPONSE_3",
+      "activityId": "2575859499",
+      "attemptSegment": "0",
+      "questionId": "i_1_RESPONSE_3",
+      "answer": "Unfortunately, none of us have experience cooking Korean food.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-group-selection-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575859499",
+        "observedAt": "2026-12-26T01:50:02.735Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:50:02.735Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
