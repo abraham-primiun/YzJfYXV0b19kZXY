@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575856967",
+  "title": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:0",
+      "id": "2575856967:0:i_1RESPONSE_1",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "salmon",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:1",
+      "id": "2575856967:0:i_1RESPONSE_2",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_2",
+      "answer": "else",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:2",
+      "id": "2575856967:0:i_1RESPONSE_3",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_3",
+      "answer": "grilled",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:3",
+      "id": "2575856967:0:i_1RESPONSE_4",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_4",
+      "answer": "what",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:4",
+      "id": "2575856967:0:i_1RESPONSE_5",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_5",
+      "answer": "usually",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:5",
+      "id": "2575856967:0:i_1RESPONSE_6",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_6",
+      "answer": "today",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:6",
+      "id": "2575856967:0:i_1RESPONSE_7",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_7",
+      "answer": "sandwich",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about food preferences 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "mehmet:so, what do you feel like? liz:the [slot] looks good, but i had it last night. i'd rather try something [slot] .mehmet:well, how about the salad with [slot] shrimp?liz:perfect! so, [slot] are you having?mehmet:i [slot] order fish, but i'm not in the mood [slot] . maybe the steak [slot] ? liz:the steak sandwich [slot] good.|slot:7",
+      "id": "2575856967:0:i_1RESPONSE_8",
+      "activityId": "2575856967",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_8",
+      "answer": "looks",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856967",
+        "observedAt": "2026-12-26T01:31:17.380Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:31:17.380Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
