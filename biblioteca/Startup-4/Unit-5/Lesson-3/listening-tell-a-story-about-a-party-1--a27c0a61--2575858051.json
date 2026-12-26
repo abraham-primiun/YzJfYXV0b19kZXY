@@ -1,0 +1,94 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 3",
+  "activityId": "2575858051",
+  "title": "listening: tell a story about a party 1 – unit 5 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "listening: tell a story about a party 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1 [slot] 2she couldn't access her party music mix.listen again. what happened right before the party?3a storm ruined the party decorations.listen again. what couldn't jennifer do because there was no internet connection?4everyone sat down in the living room.listen again. what happened when the guests arrived?5she couldn't remember the guests' names.listen again. what happened a while after the guests arrived?6 [slot] 7 [slot] 8 [slot]|slot:0",
+      "id": "2575858051:0:i_1RESPONSE_1",
+      "activityId": "2575858051",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "The invitation website didn't work.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575858051",
+        "observedAt": "2026-12-26T01:39:42.054Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:39:42.054Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: tell a story about a party 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1 [slot] 2she couldn't access her party music mix.listen again. what happened right before the party?3a storm ruined the party decorations.listen again. what couldn't jennifer do because there was no internet connection?4everyone sat down in the living room.listen again. what happened when the guests arrived?5she couldn't remember the guests' names.listen again. what happened a while after the guests arrived?6 [slot] 7 [slot] 8 [slot]|slot:1",
+      "id": "2575858051:0:i_1RESPONSE_6",
+      "activityId": "2575858051",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_6",
+      "answer": "The pizzas got burnt.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575858051",
+        "observedAt": "2026-12-26T01:39:42.054Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:39:42.054Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: tell a story about a party 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1 [slot] 2she couldn't access her party music mix.listen again. what happened right before the party?3a storm ruined the party decorations.listen again. what couldn't jennifer do because there was no internet connection?4everyone sat down in the living room.listen again. what happened when the guests arrived?5she couldn't remember the guests' names.listen again. what happened a while after the guests arrived?6 [slot] 7 [slot] 8 [slot]|slot:2",
+      "id": "2575858051:0:i_1RESPONSE_7",
+      "activityId": "2575858051",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_7",
+      "answer": "The electricity went off.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575858051",
+        "observedAt": "2026-12-26T01:39:42.054Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:39:42.054Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "listening: tell a story about a party 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1 [slot] 2she couldn't access her party music mix.listen again. what happened right before the party?3a storm ruined the party decorations.listen again. what couldn't jennifer do because there was no internet connection?4everyone sat down in the living room.listen again. what happened when the guests arrived?5she couldn't remember the guests' names.listen again. what happened a while after the guests arrived?6 [slot] 7 [slot] 8 [slot]|slot:3",
+      "id": "2575858051:0:i_1RESPONSE_8",
+      "activityId": "2575858051",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_8",
+      "answer": "They had cheesecake for dinner.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575858051",
+        "observedAt": "2026-12-26T01:39:42.054Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:39:42.054Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
