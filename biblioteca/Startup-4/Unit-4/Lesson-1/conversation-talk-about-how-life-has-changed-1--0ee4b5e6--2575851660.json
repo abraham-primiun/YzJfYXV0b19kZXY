@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 1",
+  "activityId": "2575851660",
+  "title": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:0",
+      "id": "2575851660:0:i_1RESPONSE_1",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "thinking",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:1",
+      "id": "2575851660:0:i_1RESPONSE_2",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_2",
+      "answer": "technology",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:2",
+      "id": "2575851660:0:i_1RESPONSE_3",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_3",
+      "answer": "mean",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:3",
+      "id": "2575851660:0:i_1RESPONSE_4",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_4",
+      "answer": "social media",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:4",
+      "id": "2575851660:0:i_1RESPONSE_5",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_5",
+      "answer": "stay in touch",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:5",
+      "id": "2575851660:0:i_1RESPONSE_6",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_6",
+      "answer": "frequently",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:6",
+      "id": "2575851660:0:i_1RESPONSE_7",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_7",
+      "answer": "do",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 1 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "flavio:i was [slot] about what we used to do before all this [slot] .jim:what do you [slot] ?flavio:well, before [slot] , i would [slot] with my friends much less [slot] .jim:what do you [slot] now?flavio:now i [slot] them all the time.|slot:7",
+      "id": "2575851660:0:i_1RESPONSE_8",
+      "activityId": "2575851660",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_8",
+      "answer": "message",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851660",
+        "observedAt": "2026-12-26T00:38:11.888Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:11.888Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
