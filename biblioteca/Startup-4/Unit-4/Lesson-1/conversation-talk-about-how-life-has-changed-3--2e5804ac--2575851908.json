@@ -1,0 +1,136 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 1",
+  "activityId": "2575851908",
+  "title": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "flavio:no. i was just thinking [slot] things used to be.|[\"about how\",\"about the way\",\"of how\"]",
+      "id": "2575851908:0:itemi_1",
+      "activityId": "2575851908",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "about how",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851908",
+        "observedAt": "2026-12-26T00:38:53.959Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:53.959Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "flavio:oh, sorry…i forgot my phone today, so [slot] lost.|[\"i feel a little\",\"i feel like i'm\",\"i'm feeling a little\"]",
+      "id": "2575851908:0:itemi_2",
+      "activityId": "2575851908",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "I feel a little",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851908",
+        "observedAt": "2026-12-26T00:38:53.959Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:53.959Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "flavio:yeah, so easy! i message my friends all the time, [slot] out of the country.|[\"even if i'm\",\"even when i'm\",\"even when they're\"]",
+      "id": "2575851908:0:itemi_4",
+      "activityId": "2575851908",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "even when I'm",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851908",
+        "observedAt": "2026-12-26T00:38:53.959Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:53.959Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:she calls me whenever she gets [slot] my sister's phone!|[\"her hands on\",\"her little hands on\",\"hold of\"]",
+      "id": "2575851908:0:itemi_5",
+      "activityId": "2575851908",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "her hands on",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851908",
+        "observedAt": "2026-12-26T00:38:53.959Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:53.959Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "flavio:i turn off all the settings [slot] with my phone.|[\"and let my nephew play\",\"and then my nephew plays\",\"to let my nephew play\"]",
+      "id": "2575851908:0:itemi_6",
+      "activityId": "2575851908",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "and let my nephew play",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851908",
+        "observedAt": "2026-12-26T00:38:53.959Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:53.959Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:he was pocket dialing me [slot] . he had no idea!|[\"all that time\",\"all those times\",\"at that time\"]",
+      "id": "2575851908:0:itemi_8",
+      "activityId": "2575851908",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "all that time",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851908",
+        "observedAt": "2026-12-26T00:38:53.959Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:53.959Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
