@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 1",
+  "activityId": "2575855964",
+  "title": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "it's only been open for a few months.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_1",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "Mehmet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "i was looking forward to a long lunch, for a change.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_2",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "Liz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "good afternoon. how're you folks today?|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_3",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "the server",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "would you like something to drink while you look at the menu?|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_4",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "the server",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "it's not sweetened, is it?|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_5",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "Mehmet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "that's the fish chowder.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_6",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "the server",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "we're in the middle of the city!|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_7",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Liz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "the chicken sandwich is the best.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855964:0:itemi_8",
+      "activityId": "2575855964",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "Mehmet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855964",
+        "observedAt": "2026-12-26T01:19:30.600Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:30.600Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
