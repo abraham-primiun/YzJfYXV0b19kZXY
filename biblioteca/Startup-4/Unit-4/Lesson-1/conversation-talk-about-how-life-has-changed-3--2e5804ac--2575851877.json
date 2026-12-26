@@ -1,0 +1,31 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 1",
+  "activityId": "2575851877",
+  "title": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: talk about how life has changed 3 – unit 4 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "jim:she calls me whenever she gets [slot] my sister's phone!|[\"her hands on\",\"her little hands on\",\"hold of\"]",
+      "id": "2575851877:0:itemi_5",
+      "activityId": "2575851877",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "her hands on",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851877",
+        "observedAt": "2026-12-26T00:38:32.786Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:38:32.786Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
