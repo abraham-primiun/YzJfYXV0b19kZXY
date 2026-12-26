@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575856627",
+  "title": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:would you like a salad or a side of potatoes with your entrée? b: [slot] . (i / prefer / have / a salad)",
+      "id": "2575856627:0:itemi_2",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "I'd prefer to have a salad",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:do you want to make some pasta?b: [slot] . (i / rather / make / rice)",
+      "id": "2575856627:0:itemi_3",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "I'd rather make rice",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:do you want to get some shrimp or salmon?b:can we get something else? [slot] . (i / rather / not / eat / seafood tonight)",
+      "id": "2575856627:0:itemi_4",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "I'd rather not eat seafood tonight",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:do stacy and shannon want to sit on the patio?b:no. [slot] . (they / prefer / not / sit outside)",
+      "id": "2575856627:0:itemi_5",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "They'd prefer not to sit outside",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a: [slot] ? (you / prefer / order / the chicken or the fish)b:the fish, please.",
+      "id": "2575856627:0:itemi_6",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "Would you prefer to order the chicken or the fish",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:what does your son want to drink? [slot] ? (he / rather / have milk or juice)b:milk, please.",
+      "id": "2575856627:0:itemi_7",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Would he rather have milk or juice",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:i know you're tired of chicken. [slot] ? (what / you / rather / cook tonight)b:let's grill some salmon.",
+      "id": "2575856627:0:itemi_8",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "What would you rather cook tonight",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 2 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:elise has a lot of work tomorrow. she wants to meet some other time.b:no problem. [slot] ? (when / she / prefer / meet)",
+      "id": "2575856627:0:itemi_9",
+      "activityId": "2575856627",
+      "attemptSegment": "0",
+      "questionId": "itemi_9",
+      "answer": "When would she prefer to meet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856627",
+        "observedAt": "2026-12-26T01:27:43.469Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:27:43.469Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
