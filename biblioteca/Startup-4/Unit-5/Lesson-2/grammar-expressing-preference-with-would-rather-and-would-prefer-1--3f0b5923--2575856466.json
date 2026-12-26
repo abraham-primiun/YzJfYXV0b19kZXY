@@ -1,0 +1,94 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575856466",
+  "title": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:does your daughter want a side of french fries?b:no, thanks. she [slot] have a cup of fruit.",
+      "id": "2575856466:0:itemi_2",
+      "activityId": "2575856466",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "'d rather",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856466",
+        "observedAt": "2026-12-26T01:25:54.745Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:25:54.745Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:which day do you want to go out for dinner, friday or saturday?b:i [slot] to go on saturday.",
+      "id": "2575856466:0:itemi_3",
+      "activityId": "2575856466",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "'d prefer",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856466",
+        "observedAt": "2026-12-26T01:25:54.745Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:25:54.745Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:what kind of appetizer do you want with your entrée?b:i [slot] to order an appetizer. i'm not that hungry.",
+      "id": "2575856466:0:itemi_7",
+      "activityId": "2575856466",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "'d prefer not",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856466",
+        "observedAt": "2026-12-26T01:25:54.745Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:25:54.745Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:let's ask for a table on the patio.b:i [slot] sit outside. it's really hot.",
+      "id": "2575856466:0:itemi_8",
+      "activityId": "2575856466",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "'d rather not",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856466",
+        "observedAt": "2026-12-26T01:25:54.745Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:25:54.745Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
