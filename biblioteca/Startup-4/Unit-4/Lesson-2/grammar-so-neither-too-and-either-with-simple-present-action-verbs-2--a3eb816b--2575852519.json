@@ -1,0 +1,73 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 2",
+  "activityId": "2575852519",
+  "title": "grammar: so, neither, too, and either with simple present action verbs 2 – unit 4 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: so, neither, too, and either with simple present action verbs 2 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:lana dances beautifully.b: [slot] kristen.",
+      "id": "2575852519:0:itemi_2",
+      "activityId": "2575852519",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "So does",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575852519",
+        "observedAt": "2026-12-26T00:47:35.800Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:47:35.800Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: so, neither, too, and either with simple present action verbs 2 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:i don't want to go out tonight.b: [slot] i. i'm really tired.",
+      "id": "2575852519:0:itemi_6",
+      "activityId": "2575852519",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "Neither do",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575852519",
+        "observedAt": "2026-12-26T00:47:35.800Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:47:35.800Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: so, neither, too, and either with simple present action verbs 2 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:did you know kevin speaks chinese?b:really? [slot] i. i worked in taiwan for two years.",
+      "id": "2575852519:0:itemi_8",
+      "activityId": "2575852519",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "So do",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575852519",
+        "observedAt": "2026-12-26T00:47:35.800Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:47:35.800Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
