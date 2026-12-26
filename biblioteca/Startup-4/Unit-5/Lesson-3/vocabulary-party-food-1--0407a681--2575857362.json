@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 3",
+  "activityId": "2575857362",
+  "title": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "it's time for dessert. would you please cut the [slot] for our guests?",
+      "id": "2575857362:0:itemi_1",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "cheesecake",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "you don't know [slot] ? it's a wonderful mexican dip made from avocado.",
+      "id": "2575857362:0:itemi_2",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "guacamole",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i brought chips and [slot] . but be careful—it's spicy!",
+      "id": "2575857362:0:itemi_3",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "salsa",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i don't really like [slot] . they're so dry and salty!",
+      "id": "2575857362:0:itemi_4",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "pretzels",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "try the [slot] . it's a delicious spread from the middle east. you can put it on bread or crackers.",
+      "id": "2575857362:0:itemi_5",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "hummus",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "i brought crackers and goat [slot] .",
+      "id": "2575857362:0:itemi_6",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "cheese",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "sometimes they have [slot] and coffee at work in the morning. i love the chocolate ones!",
+      "id": "2575857362:0:itemi_7",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "donuts",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: party food 1 – unit 5 > lesson 3 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "my [slot] is completely vegetarian. i just use beans—no meat at all.",
+      "id": "2575857362:0:itemi_8",
+      "activityId": "2575857362",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "chili",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575857362",
+        "observedAt": "2026-12-26T01:33:31.190Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:33:31.190Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
