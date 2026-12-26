@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575856846",
+  "title": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "brother|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_1",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "/ʌ/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "continue|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_2",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "/u/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "push|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_3",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "/ʊ/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "would|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_4",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "/ʊ/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "dull|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_5",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "/ʌ/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "true|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_6",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "/u/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "shook|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_7",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "/ʊ/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /u/, /ʊ/, and /ʌ/ 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "soon|[\"/u/\",\"/ʊ/\",\"/ʌ/\"]",
+      "id": "2575856846:0:itemi_8",
+      "activityId": "2575856846",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "/u/",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856846",
+        "observedAt": "2026-12-26T01:29:01.606Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:29:01.606Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
