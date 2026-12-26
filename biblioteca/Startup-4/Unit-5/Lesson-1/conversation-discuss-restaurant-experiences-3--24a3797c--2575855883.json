@@ -1,0 +1,52 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 1",
+  "activityId": "2575855883",
+  "title": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "i was looking forward to a long lunch, for a change.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855883:0:itemi_2",
+      "activityId": "2575855883",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "Liz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855883",
+        "observedAt": "2026-12-26T01:19:06.937Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:06.937Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "we're in the middle of the city!|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855883:0:itemi_7",
+      "activityId": "2575855883",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Liz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855883",
+        "observedAt": "2026-12-26T01:19:06.937Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:06.937Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
