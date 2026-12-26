@@ -1,0 +1,31 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 4",
+  "activityId": "2575858771",
+  "title": "reading: a restaurant review 1 – unit 5 > lesson 4 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "reading: a restaurant review 1 – unit 5 > lesson 4 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "what can you learn from all three reviews?the food is good, but the service is sometimes bad.the service is great, but the food is usually bad.sometimes the food and service are good, and sometimes they are bad.|[\"sometimes the food and service are good, and sometimes they are bad.\",\"the food is good, but the service is sometimes bad.\",\"the service is great, but the food is usually bad.\"]",
+      "id": "2575858771:0:itemi_1",
+      "activityId": "2575858771",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "The food is good, but the service is sometimes bad.",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575858771",
+        "observedAt": "2026-12-26T01:44:14.614Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:44:14.614Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
