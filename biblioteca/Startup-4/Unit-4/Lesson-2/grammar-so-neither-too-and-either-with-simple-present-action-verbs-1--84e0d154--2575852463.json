@@ -1,0 +1,52 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 2",
+  "activityId": "2575852463",
+  "title": "grammar: so, neither, too, and either with simple present action verbs 1 – unit 4 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: so, neither, too, and either with simple present action verbs 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "a:hannah doesn't like science fiction movies.b:niko [slot] . let's pick another movie.|[\"does, too\",\"doesn't, either\",\"neither does\"]",
+      "id": "2575852463:0:itemi_2",
+      "activityId": "2575852463",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "doesn't, either",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575852463",
+        "observedAt": "2026-12-26T00:44:37.362Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:44:37.362Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: so, neither, too, and either with simple present action verbs 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "a:i love kenzo's paintings.b: [slot] i. he's really talented.|[\"neither do\",\"neither does\",\"so do\"]",
+      "id": "2575852463:0:itemi_5",
+      "activityId": "2575852463",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "So do",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575852463",
+        "observedAt": "2026-12-26T00:44:37.362Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:44:37.362Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
