@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 2",
+  "activityId": "2575853535",
+  "title": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "stay in touch.",
+      "id": "2575853535:0:itemi_1",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "Stay",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "jill loves suspense.",
+      "id": "2575853535:0:itemi_2",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "Jill",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "meet in person",
+      "id": "2575853535:0:itemi_3",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "meet",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "life has changed.",
+      "id": "2575853535:0:itemi_4",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "Life",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "conversation",
+      "id": "2575853535:0:itemi_5",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "con",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "very cool",
+      "id": "2575853535:0:itemi_6",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "ve",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "listen to jazz",
+      "id": "2575853535:0:itemi_7",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "lis",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: sentence rhythm 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "word-selection",
+      "questionSignature": "send an email",
+      "id": "2575853535:0:itemi_8",
+      "activityId": "2575853535",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "send",
+      "result": "confirmed_correct",
+      "activityKind": "practice",
+      "provenance": {
+        "profileId": "myenglishlab-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575853535",
+        "observedAt": "2026-12-26T00:56:04.559Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:56:04.559Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
