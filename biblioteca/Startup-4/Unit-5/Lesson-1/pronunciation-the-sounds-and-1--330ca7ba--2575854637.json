@@ -1,0 +1,178 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 1",
+  "activityId": "2575854637",
+  "title": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "damagejobimagineeach|[\"damage\",\"each\",\"imagine\",\"job\"]",
+      "id": "2575854637:0:itemi_1",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "each",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "televisionvisualizeshinyleisure|[\"leisure\",\"shiny\",\"television\",\"visualize\"]",
+      "id": "2575854637:0:itemi_2",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "shiny",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "definitionchaseshareissue|[\"chase\",\"definition\",\"issue\",\"share\"]",
+      "id": "2575854637:0:itemi_3",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_3",
+      "answer": "chase",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "questionteachermuchdelicious|[\"delicious\",\"much\",\"question\",\"teacher\"]",
+      "id": "2575854637:0:itemi_4",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "delicious",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "pleasurefriendshipconclusionunusual|[\"conclusion\",\"friendship\",\"pleasure\",\"unusual\"]",
+      "id": "2575854637:0:itemi_5",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "friendship",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "checkobjectresearchchoose|[\"check\",\"choose\",\"object\",\"research\"]",
+      "id": "2575854637:0:itemi_6",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_6",
+      "answer": "object",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "logicaloriginalshutstrange|[\"logical\",\"original\",\"shut\",\"strange\"]",
+      "id": "2575854637:0:itemi_7",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "shut",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "pronunciation: the sounds /ʃ/, /ʒ/, /ʧ/, and /ʤ/ 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "pressureefficientwishsuch|[\"efficient\",\"pressure\",\"such\",\"wish\"]",
+      "id": "2575854637:0:itemi_8",
+      "activityId": "2575854637",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "such",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854637",
+        "observedAt": "2026-12-26T01:06:36.797Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:06:36.797Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
