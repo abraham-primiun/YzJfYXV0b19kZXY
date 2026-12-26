@@ -1,0 +1,115 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 1",
+  "activityId": "2575855939",
+  "title": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "it's only been open for a few months.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855939:0:itemi_1",
+      "activityId": "2575855939",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "Mehmet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855939",
+        "observedAt": "2026-12-26T01:19:21.051Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:21.051Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "i was looking forward to a long lunch, for a change.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855939:0:itemi_2",
+      "activityId": "2575855939",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "Liz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855939",
+        "observedAt": "2026-12-26T01:19:21.051Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:21.051Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "it's not sweetened, is it?|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855939:0:itemi_5",
+      "activityId": "2575855939",
+      "attemptSegment": "0",
+      "questionId": "itemi_5",
+      "answer": "Mehmet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855939",
+        "observedAt": "2026-12-26T01:19:21.051Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:21.051Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "we're in the middle of the city!|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855939:0:itemi_7",
+      "activityId": "2575855939",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "Liz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855939",
+        "observedAt": "2026-12-26T01:19:21.051Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:21.051Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "conversation: discuss restaurant experiences 3 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "multiple-choice",
+      "questionSignature": "the chicken sandwich is the best.|[\"liz\",\"mehmet\",\"the server\"]",
+      "id": "2575855939:0:itemi_8",
+      "activityId": "2575855939",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "Mehmet",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-multiple-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575855939",
+        "observedAt": "2026-12-26T01:19:21.051Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:19:21.051Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
