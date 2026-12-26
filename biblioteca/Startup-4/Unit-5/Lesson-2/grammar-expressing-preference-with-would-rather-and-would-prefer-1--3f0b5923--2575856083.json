@@ -1,0 +1,52 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 2",
+  "activityId": "2575856083",
+  "title": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:does your daughter want a side of french fries?b:no, thanks. she [slot] have a cup of fruit.",
+      "id": "2575856083:0:itemi_2",
+      "activityId": "2575856083",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "'d rather",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856083",
+        "observedAt": "2026-12-26T01:22:02.129Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:22:02.129Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "grammar: expressing preference with would rather and would prefer 1 – unit 5 > lesson 2 – myenglishlab",
+      "exerciseType": "fill-in",
+      "questionSignature": "a:let's ask for a table on the patio.b:i [slot] sit outside. it's really hot.",
+      "id": "2575856083:0:itemi_8",
+      "activityId": "2575856083",
+      "attemptSegment": "0",
+      "questionId": "itemi_8",
+      "answer": "'d rather not",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-fill-in-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575856083",
+        "observedAt": "2026-12-26T01:22:02.129Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:22:02.129Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
