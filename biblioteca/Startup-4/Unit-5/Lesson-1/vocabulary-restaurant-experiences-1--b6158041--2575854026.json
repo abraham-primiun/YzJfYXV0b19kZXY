@@ -1,0 +1,136 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 5",
+  "lesson": "Lesson 1",
+  "activityId": "2575854026",
+  "title": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "these potatoes need something. they're so boring and [slot] .|[\"bland\",\"fresh\",\"greasy\"]",
+      "id": "2575854026:0:itemi_1",
+      "activityId": "2575854026",
+      "attemptSegment": "0",
+      "questionId": "itemi_1",
+      "answer": "bland",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854026",
+        "observedAt": "2026-12-26T01:00:38.014Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:00:38.014Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "we have been waiting for 45 minutes. why is the service so [slot] here?|[\"efficient\",\"rushed\",\"slow\"]",
+      "id": "2575854026:0:itemi_11",
+      "activityId": "2575854026",
+      "attemptSegment": "0",
+      "questionId": "itemi_11",
+      "answer": "slow",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854026",
+        "observedAt": "2026-12-26T01:00:38.014Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:00:38.014Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "i need a napkin. this chicken is really [slot] .|[\"bland\",\"fresh\",\"greasy\"]",
+      "id": "2575854026:0:itemi_2",
+      "activityId": "2575854026",
+      "attemptSegment": "0",
+      "questionId": "itemi_2",
+      "answer": "greasy",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854026",
+        "observedAt": "2026-12-26T01:00:38.014Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:00:38.014Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "don't use that bread for the sandwiches. it's [slot] . i bought it last week.|[\"bland\",\"fresh\",\"stale\"]",
+      "id": "2575854026:0:itemi_4",
+      "activityId": "2575854026",
+      "attemptSegment": "0",
+      "questionId": "itemi_4",
+      "answer": "stale",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854026",
+        "observedAt": "2026-12-26T01:00:38.014Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:00:38.014Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "we'll never get a table on friday night. they're always really [slot] then.|[\"casual\",\"crowded\",\"formal\"]",
+      "id": "2575854026:0:itemi_7",
+      "activityId": "2575854026",
+      "attemptSegment": "0",
+      "questionId": "itemi_7",
+      "answer": "crowded",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854026",
+        "observedAt": "2026-12-26T01:00:38.014Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:00:38.014Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: restaurant experiences 1 – unit 5 > lesson 1 – myenglishlab",
+      "exerciseType": "inline-choice",
+      "questionSignature": "i don't like that place—it's always too [slot] . let's go somewhere more relaxing.|[\"cozy\",\"efficient\",\"rushed\"]",
+      "id": "2575854026:0:itemi_9",
+      "activityId": "2575854026",
+      "attemptSegment": "0",
+      "questionId": "itemi_9",
+      "answer": "rushed",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-inline-choice-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575854026",
+        "observedAt": "2026-12-26T01:00:38.014Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T01:00:38.014Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
