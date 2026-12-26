@@ -1,0 +1,262 @@
+{
+  "formatVersion": 2,
+  "book": "Startup 4",
+  "unit": "Unit 4",
+  "lesson": "Lesson 2",
+  "activityId": "2575851972",
+  "title": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+  "answers": [
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1a:what kind of movie do you want to watch?b:how about [slot] ? i feel like something exciting.2a:do you prefer picasso or van gogh? b:i'm not really interested in [slot] . i prefer photography.3a:i like movies with spaceships and aliens.b:then maybe you'll like this one. it's [slot] .4a:why do they play this music on the radio all day?b:because it's [slot] music. that's what the name means—everybody likes it!5a:what is that strange thing on the lawn?b:it's a metal [slot] . i think it's a bird.6a:look at this picture. do you know who this band is?b:nope. but they have two electric guitars and long hair, so it's probably a [slot] band.|slot:0",
+      "id": "2575851972:0:i_1RESPONSE_1",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_1",
+      "answer": "action/adventure",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1a:what kind of movie do you want to watch?b:how about [slot] ? i feel like something exciting.2a:do you prefer picasso or van gogh? b:i'm not really interested in [slot] . i prefer photography.3a:i like movies with spaceships and aliens.b:then maybe you'll like this one. it's [slot] .4a:why do they play this music on the radio all day?b:because it's [slot] music. that's what the name means—everybody likes it!5a:what is that strange thing on the lawn?b:it's a metal [slot] . i think it's a bird.6a:look at this picture. do you know who this band is?b:nope. but they have two electric guitars and long hair, so it's probably a [slot] band.|slot:1",
+      "id": "2575851972:0:i_1RESPONSE_2",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_2",
+      "answer": "painting",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1a:what kind of movie do you want to watch?b:how about [slot] ? i feel like something exciting.2a:do you prefer picasso or van gogh? b:i'm not really interested in [slot] . i prefer photography.3a:i like movies with spaceships and aliens.b:then maybe you'll like this one. it's [slot] .4a:why do they play this music on the radio all day?b:because it's [slot] music. that's what the name means—everybody likes it!5a:what is that strange thing on the lawn?b:it's a metal [slot] . i think it's a bird.6a:look at this picture. do you know who this band is?b:nope. but they have two electric guitars and long hair, so it's probably a [slot] band.|slot:2",
+      "id": "2575851972:0:i_1RESPONSE_3",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_3",
+      "answer": "science fiction",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1a:what kind of movie do you want to watch?b:how about [slot] ? i feel like something exciting.2a:do you prefer picasso or van gogh? b:i'm not really interested in [slot] . i prefer photography.3a:i like movies with spaceships and aliens.b:then maybe you'll like this one. it's [slot] .4a:why do they play this music on the radio all day?b:because it's [slot] music. that's what the name means—everybody likes it!5a:what is that strange thing on the lawn?b:it's a metal [slot] . i think it's a bird.6a:look at this picture. do you know who this band is?b:nope. but they have two electric guitars and long hair, so it's probably a [slot] band.|slot:3",
+      "id": "2575851972:0:i_1RESPONSE_4",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_4",
+      "answer": "pop",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1a:what kind of movie do you want to watch?b:how about [slot] ? i feel like something exciting.2a:do you prefer picasso or van gogh? b:i'm not really interested in [slot] . i prefer photography.3a:i like movies with spaceships and aliens.b:then maybe you'll like this one. it's [slot] .4a:why do they play this music on the radio all day?b:because it's [slot] music. that's what the name means—everybody likes it!5a:what is that strange thing on the lawn?b:it's a metal [slot] . i think it's a bird.6a:look at this picture. do you know who this band is?b:nope. but they have two electric guitars and long hair, so it's probably a [slot] band.|slot:4",
+      "id": "2575851972:0:i_1RESPONSE_5",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_5",
+      "answer": "sculpture",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "1a:what kind of movie do you want to watch?b:how about [slot] ? i feel like something exciting.2a:do you prefer picasso or van gogh? b:i'm not really interested in [slot] . i prefer photography.3a:i like movies with spaceships and aliens.b:then maybe you'll like this one. it's [slot] .4a:why do they play this music on the radio all day?b:because it's [slot] music. that's what the name means—everybody likes it!5a:what is that strange thing on the lawn?b:it's a metal [slot] . i think it's a bird.6a:look at this picture. do you know who this band is?b:nope. but they have two electric guitars and long hair, so it's probably a [slot] band.|slot:5",
+      "id": "2575851972:0:i_1RESPONSE_6",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_1RESPONSE_6",
+      "answer": "rock",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "7a:that movie was so scary!b:i know! i don't like [slot] . it keeps me awake at night.8a:my mom doesn't like [slot] .b:mine doesn't either. she says the beat is too loud and she can't understand the words.9a:i have never laughed so hard at a movie before!b:i know! that was the best [slot] ever.10a:wow, that looks like an expensive camera.b:it is. i'm studying [slot] .11a:what kind of music is this? it's so relaxing. b:it's [slot] . this is my favorite saxophone player.12a:she moves so beautifully.b:yeah. she loves [slot] , especially ballet.|slot:0",
+      "id": "2575851972:0:i_2RESPONSE_1",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_2RESPONSE_1",
+      "answer": "suspense",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "7a:that movie was so scary!b:i know! i don't like [slot] . it keeps me awake at night.8a:my mom doesn't like [slot] .b:mine doesn't either. she says the beat is too loud and she can't understand the words.9a:i have never laughed so hard at a movie before!b:i know! that was the best [slot] ever.10a:wow, that looks like an expensive camera.b:it is. i'm studying [slot] .11a:what kind of music is this? it's so relaxing. b:it's [slot] . this is my favorite saxophone player.12a:she moves so beautifully.b:yeah. she loves [slot] , especially ballet.|slot:1",
+      "id": "2575851972:0:i_2RESPONSE_2",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_2RESPONSE_2",
+      "answer": "hip hop",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "7a:that movie was so scary!b:i know! i don't like [slot] . it keeps me awake at night.8a:my mom doesn't like [slot] .b:mine doesn't either. she says the beat is too loud and she can't understand the words.9a:i have never laughed so hard at a movie before!b:i know! that was the best [slot] ever.10a:wow, that looks like an expensive camera.b:it is. i'm studying [slot] .11a:what kind of music is this? it's so relaxing. b:it's [slot] . this is my favorite saxophone player.12a:she moves so beautifully.b:yeah. she loves [slot] , especially ballet.|slot:2",
+      "id": "2575851972:0:i_2RESPONSE_3",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_2RESPONSE_3",
+      "answer": "comedy",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "7a:that movie was so scary!b:i know! i don't like [slot] . it keeps me awake at night.8a:my mom doesn't like [slot] .b:mine doesn't either. she says the beat is too loud and she can't understand the words.9a:i have never laughed so hard at a movie before!b:i know! that was the best [slot] ever.10a:wow, that looks like an expensive camera.b:it is. i'm studying [slot] .11a:what kind of music is this? it's so relaxing. b:it's [slot] . this is my favorite saxophone player.12a:she moves so beautifully.b:yeah. she loves [slot] , especially ballet.|slot:3",
+      "id": "2575851972:0:i_2RESPONSE_4",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_2RESPONSE_4",
+      "answer": "photography",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "7a:that movie was so scary!b:i know! i don't like [slot] . it keeps me awake at night.8a:my mom doesn't like [slot] .b:mine doesn't either. she says the beat is too loud and she can't understand the words.9a:i have never laughed so hard at a movie before!b:i know! that was the best [slot] ever.10a:wow, that looks like an expensive camera.b:it is. i'm studying [slot] .11a:what kind of music is this? it's so relaxing. b:it's [slot] . this is my favorite saxophone player.12a:she moves so beautifully.b:yeah. she loves [slot] , especially ballet.|slot:4",
+      "id": "2575851972:0:i_2RESPONSE_5",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_2RESPONSE_5",
+      "answer": "jazz",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    },
+    {
+      "exerciseTitle": "vocabulary: entertainment 1 – unit 4 > lesson 2 – myenglishlab",
+      "exerciseType": "drag-drop",
+      "questionSignature": "7a:that movie was so scary!b:i know! i don't like [slot] . it keeps me awake at night.8a:my mom doesn't like [slot] .b:mine doesn't either. she says the beat is too loud and she can't understand the words.9a:i have never laughed so hard at a movie before!b:i know! that was the best [slot] ever.10a:wow, that looks like an expensive camera.b:it is. i'm studying [slot] .11a:what kind of music is this? it's so relaxing. b:it's [slot] . this is my favorite saxophone player.12a:she moves so beautifully.b:yeah. she loves [slot] , especially ballet.|slot:5",
+      "id": "2575851972:0:i_2RESPONSE_6",
+      "activityId": "2575851972",
+      "attemptSegment": "0",
+      "questionId": "i_2RESPONSE_6",
+      "answer": "dance",
+      "result": "confirmed_correct",
+      "activityKind": "review",
+      "provenance": {
+        "profileId": "myenglishlab-drag-drop-report-v1",
+        "profileVersion": "1.0.0",
+        "reportId": "2575851972",
+        "observedAt": "2026-12-26T00:43:38.197Z",
+        "confirmationMarker": ".correctAnswer"
+      },
+      "savedAt": "2026-12-26T00:43:38.197Z",
+      "bookName": "Startup 4"
+    }
+  ]
+}
